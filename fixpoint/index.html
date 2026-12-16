@@ -1,0 +1,124 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A clean, mobile-friendly website template for a local service business.">
+  <title>FixPoint — Local Service Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="FixPoint home">
+      <span class="brand-mark">F</span> FixPoint
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <nav class="nav" id="siteNav">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="nav-cta">Get a quote</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">LOCAL SERVICE • HONEST WORK</p>
+        <h1>Small problems.<br><span>Reliable solutions.</span></h1>
+        <p class="hero-text">
+          Friendly, dependable help for your everyday repair and maintenance needs.
+          Replace this text with the services your business actually provides.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contact">Request a quote</a>
+          <a class="button button-light" href="#services">Explore services</a>
+        </div>
+
+        <p class="trust-note">Clear communication · Fair estimates · Customer-first service</p>
+      </div>
+
+      <div class="hero-card" aria-label="Service highlight">
+        <div class="hero-icon">✦</div>
+        <p class="card-kicker">HERE WHEN YOU NEED US</p>
+        <h2>Service you can feel good about.</h2>
+        <p>Tell visitors what makes your business trustworthy. Keep it specific and truthful.</p>
+        <div class="card-line"><span></span><span></span><span></span></div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT WE DO</p>
+        <h2>Practical help, done properly.</h2>
+        <p>Use these cards to explain your three main services.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="service-icon">⌁</div>
+          <h3>Repairs</h3>
+          <p>Describe a common repair service and the problem it solves for customers.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">◈</div>
+          <h3>Installation</h3>
+          <p>Explain what you install, who it helps, and what customers can expect.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">✳</div>
+          <h3>Maintenance</h3>
+          <p>Describe routine care, inspections, or ongoing support you genuinely offer.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-band" id="about">
+      <div>
+        <p class="eyebrow">A LITTLE ABOUT US</p>
+        <h2>A local team that values your time.</h2>
+      </div>
+      <p>
+        Replace this sample paragraph with a short, honest introduction:
+        your experience, service area, working hours, and what customers
+        can expect when they contact you.
+      </p>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-copy">
+        <p class="eyebrow">LET'S TALK</p>
+        <h2>Need a hand with something?</h2>
+        <p>Send a message and tell us what you need. We’ll get back to you as soon as possible.</p>
+        <p class="contact-detail"><strong>Phone / WhatsApp</strong><br>+92 3XX XXXXXXX</p>
+        <p class="contact-detail"><strong>Service area</strong><br>Your city or area</p>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <label for="customerName">Your name</label>
+        <input id="customerName" name="name" type="text" placeholder="Name" required>
+
+        <label for="customerMessage">What do you need help with?</label>
+        <textarea id="customerMessage" name="message" rows="4" placeholder="Briefly describe the job..." required></textarea>
+
+        <button class="button button-primary" type="submit">Prepare WhatsApp message</button>
+        <p class="form-note" id="formNote">Demo form: add the business WhatsApp number in script.js before publishing.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand brand-footer" href="#home">
+      <span class="brand-mark">F</span> FixPoint
+    </a>
+    <p>© <span id="year"></span> FixPoint. Demo website template.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
