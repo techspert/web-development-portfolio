@@ -172,7 +172,7 @@ function noticebar_display_bar() {
     if ( $displayed ) {
         return;
     }
-    $displayed = true;
+    
 
     $defaults = noticebar_default_settings();
     $saved = get_option( 'noticebar_settings', array() );
@@ -185,6 +185,8 @@ function noticebar_display_bar() {
     if ( empty( $settings['message'] ) ) {
         return;
     }
+
+    $displayed = true;
 
     $bg_color = sanitize_hex_color( $settings['bg_color'] );
     $text_color = sanitize_hex_color( $settings['text_color'] );
