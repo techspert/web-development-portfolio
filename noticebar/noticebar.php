@@ -5,6 +5,8 @@
  * Description: A simple and responsive announcement bar for WordPress websites.
  * Version: 1.0.0
  * Author: Techspert
+ * Requires at least: 5.0
+ * Requires PHP: 7.4
  * License: GPL-2.0-or-later
  * Text Domain: noticebar
  */
