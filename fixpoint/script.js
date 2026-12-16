@@ -1,4 +1,4 @@
-
+alert("FixPoint JavaScript is working!");
 // FixPoint — Mobile navigation and WhatsApp contact form
 
 const menuToggle = document.getElementById("menuToggle");
