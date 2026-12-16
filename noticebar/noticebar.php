@@ -202,4 +202,18 @@ function noticebar_display_bar() {
     </div>
     <?php
 }
+
+
+// Load NoticeBar stylesheet on the frontend.
+function noticebar_enqueue_styles() {
+    wp_enqueue_style(
+        'noticebar-style',
+        plugin_dir_url( __FILE__ ) . 'style.css',
+        array(),
+        '1.0.0'
+    );
+}
+add_action( 'wp_enqueue_scripts', 'noticebar_enqueue_styles' );
+
+
 add_action( 'wp_body_open', 'noticebar_display_bar' );
