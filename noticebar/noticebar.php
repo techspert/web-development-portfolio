@@ -234,3 +234,11 @@ function noticebar_shortcode() {
     return ob_get_clean();
 }
 add_shortcode( 'noticebar', 'noticebar_shortcode' );
+
+
+// Clean up plugin settings when uninstalled.
+function noticebar_uninstall() {
+    delete_option( 'noticebar_settings' );
+}
+
+register_uninstall_hook( __FILE__, 'noticebar_uninstall' );
