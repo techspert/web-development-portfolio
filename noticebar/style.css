@@ -1,0 +1,52 @@
+
+.noticebar-wrapper {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.noticebar-message {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.6;
+    font-weight: 500;
+}
+
+.noticebar-button {
+    display: inline-block;
+    padding: 9px 17px;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.18);
+    color: inherit;
+    border: 1px solid currentColor;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: opacity 0.2s ease;
+}
+
+.noticebar-button:hover {
+    opacity: 0.8;
+}
+
+@media (max-width: 480px) {
+    .noticebar-wrapper {
+        padding: 12px;
+        gap: 9px;
+    }
+
+    .noticebar-message {
+        font-size: 14px;
+    }
+
+    .noticebar-button {
+        padding: 8px 14px;
+    }
+}
