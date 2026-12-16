@@ -217,3 +217,11 @@ add_action( 'wp_enqueue_scripts', 'noticebar_enqueue_styles' );
 
 
 add_action( 'wp_body_open', 'noticebar_display_bar' );
+
+// Register NoticeBar shortcode.
+function noticebar_shortcode() {
+    ob_start();
+    noticebar_display_bar();
+    return ob_get_clean();
+}
+add_shortcode( 'noticebar', 'noticebar_shortcode' );
