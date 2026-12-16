@@ -165,6 +165,13 @@ function noticebar_settings_page() {
 
 // Display announcement bar on the website.
 function noticebar_display_bar() {
+        static $displayed = false;
+
+    if ( $displayed ) {
+        return;
+    }
+    $displayed = true;
+
     $defaults = noticebar_default_settings();
     $saved = get_option( 'noticebar_settings', array() );
     $settings = wp_parse_args( $saved, $defaults );
